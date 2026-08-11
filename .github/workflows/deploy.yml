@@ -21,6 +21,8 @@ jobs:
           pip install jupyter-book
 
       - name: Build static site
+        env:
+          BASE_URL: /Entregas_Dataviz
         run: |
           jupyter-book build --html
 

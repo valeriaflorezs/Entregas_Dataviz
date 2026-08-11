@@ -1,1 +1,1 @@
-import{a}from"/build/_shared/chunk-RX3YIEIM.js";import"/build/_shared/chunk-CBDDV5MN.js";import"/build/_shared/chunk-OZE3FFNP.js";export default a();
+import{a}from"/Entregas_Dataviz/build/_shared/chunk-RX3YIEIM.js";import"/Entregas_Dataviz/build/_shared/chunk-CBDDV5MN.js";import"/Entregas_Dataviz/build/_shared/chunk-OZE3FFNP.js";export default a();

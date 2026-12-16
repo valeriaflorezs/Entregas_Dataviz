@@ -4,4 +4,10 @@
   <url>
     <loc>http://localhost:3000</loc>
   </url>
+  <url>
+    <loc>http://localhost:3000/entregable1</loc>
+  </url>
+  <url>
+    <loc>http://localhost:3000/readme-es</loc>
+  </url>
 </urlset>
